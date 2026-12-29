@@ -1,0 +1,224 @@
+{
+ "pairs": [
+  {
+   "question": "Can I bring my dog to the flat?",
+   "passage": "Animals: the tenant may keep pets only with the written consent of the landlord."
+  },
+  {
+   "question": "When do I have to pay each month?",
+   "passage": "Rent is due in advance, at the latest on the third working day of the calendar month."
+  },
+  {
+   "question": "What happens if I break something in the apartment?",
+   "passage": "The tenant is liable for damage caused by improper use of the premises and bears the cost of repair."
+  },
+  {
+   "question": "How much money do I have to leave with the owner at the start?",
+   "passage": "A security deposit of two monthly rents is to be provided before the keys are handed over."
+  },
+  {
+   "question": "How early do I need to tell them that I'm moving out?",
+   "passage": "The notice period for termination by the tenant is three months to the end of a month."
+  },
+  {
+   "question": "Can my friend live here while I travel?",
+   "passage": "Subletting, in whole or in part, requires prior permission."
+  },
+  {
+   "question": "Who fixes the heating?",
+   "passage": "Maintenance of technical installations is the responsibility of the property owner."
+  },
+  {
+   "question": "Am I allowed to play music at night?",
+   "passage": "Quiet hours apply from 22:00 to 06:00; noise is to be kept at room volume."
+  },
+  {
+   "question": "Can I paint the walls red?",
+   "passage": "Structural or decorative alterations have to be reversed at the end of the tenancy."
+  },
+  {
+   "question": "What if I'm sick and can't come in?",
+   "passage": "Incapacity for work is to be reported before the start of the shift; a medical certificate is needed from the third day."
+  },
+  {
+   "question": "How many days off do I get?",
+   "passage": "Employees are entitled to 28 days of annual leave per calendar year."
+  },
+  {
+   "question": "Can I work from my kitchen?",
+   "passage": "Remote work is possible on up to two days per week after agreement with the supervisor."
+  },
+  {
+   "question": "My grandmother died. Do I get free time?",
+   "passage": "Bereavement: in the event of the death of a close relative, two days of special leave are granted."
+  },
+  {
+   "question": "Do I get more if I stay late?",
+   "passage": "Overtime is compensated with a supplement of 25 percent or with time in lieu."
+  },
+  {
+   "question": "Who pays when I take the train to a customer?",
+   "passage": "Travel expenses for business trips are reimbursed on submission of receipts."
+  },
+  {
+   "question": "Can I have a second job?",
+   "passage": "Secondary employment requires notification and must not conflict with the interests of the employer."
+  },
+  {
+   "question": "What do I wear at work?",
+   "passage": "Dress code: protective footwear and the issued uniform are mandatory in the warehouse."
+  },
+  {
+   "question": "How do I quit?",
+   "passage": "Resignation must be submitted in writing to the personnel department."
+  },
+  {
+   "question": "What if someone at work is mean to me?",
+   "passage": "Complaints about harassment or bullying are treated confidentially by the ombudsperson."
+  },
+  {
+   "question": "When is my pay raised?",
+   "passage": "Salaries are reviewed annually in April on the basis of the performance assessment."
+  },
+  {
+   "question": "Will they help me learn new skills?",
+   "passage": "The company covers tuition for further training that serves the position."
+  },
+  {
+   "question": "I lost my badge, what now?",
+   "passage": "The loss of an access card is to be reported to security without delay, so that it can be deactivated."
+  },
+  {
+   "question": "My phone fell into water, do I get a new one?",
+   "passage": "Liquid damage is excluded from the warranty."
+  },
+  {
+   "question": "Can I send it back if I don't like it?",
+   "passage": "Goods may be returned within 30 days of delivery in their original packaging."
+  },
+  {
+   "question": "When will my parcel arrive?",
+   "passage": "Dispatch takes place within two working days; transit time is three to five days."
+  },
+  {
+   "question": "Is it safe for kids?",
+   "passage": "Contains small parts. Not suitable for children under 36 months."
+  },
+  {
+   "question": "The machine does not start. What do I do?",
+   "passage": "Troubleshooting: check the fuse and the mains supply if the appliance shows no function."
+  },
+  {
+   "question": "How often do I clean the coffee maker?",
+   "passage": "Descaling is recommended every two months, depending on the hardness of the water."
+  },
+  {
+   "question": "Can I drink alcohol with these pills?",
+   "passage": "The concurrent consumption of ethanol increases the sedative effect of the medication and is to be avoided."
+  },
+  {
+   "question": "What if I forgot to take my tablet?",
+   "passage": "Missed dose: take it as soon as possible unless the next one is due within four hours."
+  },
+  {
+   "question": "Can I take it while I'm expecting a baby?",
+   "passage": "Use during pregnancy only after consulting a physician."
+  },
+  {
+   "question": "Does it make me sleepy?",
+   "passage": "Side effects: drowsiness and dizziness occur in up to one in ten patients."
+  },
+  {
+   "question": "Do they pay if my bike gets stolen?",
+   "passage": "Theft of bicycles is covered up to 1,500 euros if they were secured with a lock."
+  },
+  {
+   "question": "My house burned down. What is paid?",
+   "passage": "In the event of fire, the insurer replaces the building at its reinstatement value."
+  },
+  {
+   "question": "How do I tell them about my car crash?",
+   "passage": "Accidents have to be notified to the claims department within one week, with a sketch of the scene."
+  },
+  {
+   "question": "Can I stop the contract early?",
+   "passage": "Early cancellation is possible against payment of a settlement fee."
+  },
+  {
+   "question": "How much does it cost if I pay too late?",
+   "passage": "Default interest of 9 percent per year is charged on overdue amounts."
+  },
+  {
+   "question": "Who gets my money when I die?",
+   "passage": "In the absence of a named beneficiary, the benefit falls to the legal heirs."
+  },
+  {
+   "question": "My kid can't come to class tomorrow",
+   "passage": "Pupils' absences are to be excused by a parent before 8 a.m. through the school office."
+  },
+  {
+   "question": "What do the children eat at noon?",
+   "passage": "Lunch in the canteen consists of a main dish, salad and fruit; vegetarian options are available."
+  },
+  {
+   "question": "Is there a bus to school?",
+   "passage": "Transport of pupils is organised by the district for distances above three kilometres."
+  },
+  {
+   "question": "What marks do I need to pass?",
+   "passage": "An average grade of at least 4.0 is required for promotion to the next year."
+  },
+  {
+   "question": "Who do I call when the internet is down?",
+   "passage": "Outages of the network are to be reported to the IT service desk, extension 4400."
+  },
+  {
+   "question": "Where do I leave my car?",
+   "passage": "Parking spaces for visitors are located behind the building."
+  },
+  {
+   "question": "What do I do when the alarm rings?",
+   "passage": "Evacuation: leave the building by the marked escape routes and gather at the assembly point."
+  },
+  {
+   "question": "Do you keep my data?",
+   "passage": "Personal information is stored for ten years and then erased."
+  },
+  {
+   "question": "How do I get an invoice?",
+   "passage": "Billing documents can be downloaded from the customer portal."
+  },
+  {
+   "question": "Can I bring my wife to the party?",
+   "passage": "Accompanying persons are welcome at the summer celebration."
+  }
+ ],
+ "filler": [
+  "The committee met in the spring and noted the report of the chair on the development of the region.",
+  "Deliveries to the northern depot are recorded in the ledger and countersigned by the head of the section.",
+  "The archive on the second floor holds plans, letters and photographs from the years after 1950.",
+  "The new software shows the figures of the quarter in a table that can be sorted by column.",
+  "Meetings of the board take place in the large room; minutes are written by the assistant.",
+  "The garden in front of the entrance was planted with lavender and two young birches.",
+  "Quality checks of incoming material are made with samples of twenty pieces from each lot.",
+  "The brochure presents the history of the firm from its founding as a small workshop.",
+  "Printers are to be switched to double-sided printing, and cartridges are ordered centrally.",
+  "The lift was modernised, and its cabin now has a mirror and better light.",
+  "The working group on energy compares the consumption of the three sites every quarter.",
+  "Signs in the corridor show the way to the reception, the library and the workshops."
+ ],
+ "unanswered": [
+  "What does it say about stock options?",
+  "Is there a gym?",
+  "Which bank do we use?",
+  "How do I apply for a visa?",
+  "What is the wifi password?",
+  "Do I get a company car?",
+  "Who is the president of the club?",
+  "How tall is the tower?",
+  "What is the recipe for the soup?",
+  "When was the king born?",
+  "Can I invest in shares?",
+  "How do I train for a marathon?"
+ ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supavector-search"
+version = "1.0"
+description = "Search by meaning and by words together, on your own computer. A question and your texts go in, the texts that answer it come out."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Emmanuel Bamidele" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+# To read PDF files. Everything else needs nothing but Python.
+pdf = ["pypdf"]
+
+[project.urls]
+Homepage = "https://supavector.com"
+Repository = "https://github.com/Emmanuel-Bamidele/supavector-search-model"
+
+[tool.setuptools]
+package-dir = { "" = "Python" }
+packages = ["supavector_search"]

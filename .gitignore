@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+.DS_Store
+*.xcodeproj
+xcuserdata/
+DerivedData/
+__pycache__/
+*.egg-info/
+.venv/
+/build/
+/dist/
