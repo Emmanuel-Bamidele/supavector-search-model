@@ -67,12 +67,12 @@ nDCG@10 on the two public test sets. Our rows were measured here; the others are
 
 | Search | SciFact | NFCorpus | Where it runs | From |
 |---|---|---|---|---|
-| SupaVector Search Model, words only | 0.673 | 0.322 | your computer, no model | measured here |
-| SupaVector Search Model, meaning only | 0.678 | 0.322 | your computer, 46 MB | measured here |
-| SupaVector Search Model, meaning and words | 0.705 | 0.332 | your computer, 46 MB | measured here |
-| BM25, a search by words | 0.665 | 0.325 | any computer, no model | [BEIR paper](https://arxiv.org/abs/2104.08663), table 2 |
-| all-MiniLM-L6-v2 on its own | 0.645 | 0.316 | your computer, 46 MB | [MTEB results](https://github.com/embeddings-benchmark/results/tree/main/results/sentence-transformers__all-MiniLM-L6-v2) |
-| nomic-embed-text v1.5 | 0.703 | 0.347 | your computer, 274 MB | [its model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
+| SupaVector Search Model, words only | 0.673 | 0.322 | locally, no model | measured here |
+| SupaVector Search Model, meaning only | 0.678 | 0.322 | locally, 46 MB download | measured here |
+| SupaVector Search Model, meaning and words | 0.705 | 0.332 | locally, 46 MB download | measured here |
+| BM25, a search by words | 0.665 | 0.325 | locally, no model | [BEIR paper](https://arxiv.org/abs/2104.08663), table 2 |
+| all-MiniLM-L6-v2 on its own | 0.645 | 0.316 | locally, 46 MB download | [MTEB results](https://github.com/embeddings-benchmark/results/tree/main/results/sentence-transformers__all-MiniLM-L6-v2) |
+| nomic-embed-text v1.5 | 0.703 | 0.347 | locally, 274 MB download | [its model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
 | OpenAI text-embedding-3-large | 0.778 | 0.421 | OpenAI's servers, paid | [MTEB results](https://github.com/embeddings-benchmark/results/tree/main/results/openai__text-embedding-3-large) |
 
 Published values come from other set-ups: they give the model a whole document where we give it sentences, and they rank all documents where we take the best of each side in turn. So small differences between rows mean nothing. What the table does show is the order of size: larger models find more, and they are several times as large or run on somebody else's servers.
