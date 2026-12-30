@@ -40,6 +40,16 @@ nDCG@10 says how many of the right texts are among the first ten results and how
 - **Our code**, under the MIT license, in Swift and in Python: it cuts texts into passages and sentences, searches them by words (BM25), compares them by meaning, and puts the two results together.
 - **Not inside: the model that turns sentences into numbers.** That is [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) by the Sentence Transformers project, under the Apache 2.0 license. We did not train or change it. [Ollama](https://ollama.com) downloads it (46 MB) and runs it on your computer.
 
+## In the usual terms
+
+- **Vectors: yes.** The model turns each sentence of your texts into a vector of 384 numbers (an embedding), and the question too. Sentences are compared with the question by cosine similarity, and a passage counts as much as its nearest sentence.
+- **Hybrid search: yes.** A search by words (BM25) runs next to the search by vectors. The two lists of results are put together by turns, meaning first; no scores are mixed.
+- **RAG: the retrieval part.** It finds the passages that answer a question and gives them back. It does not write an answer. In a RAG set-up, you hand its results to the language model of your choice.
+- **HNSW: no.** There is no approximate index and no vector database. The question is compared with every sentence exactly, in memory, so nothing is missed that an index would have skipped.
+- **Nothing is saved to disk.** The vectors live in memory while your program runs. After a restart, the model reads the texts again.
+
+This is right for the documents of a project, a list of products or a folder of files; see [Limits](#limits) for how much. For millions of texts that must stay indexed between runs, a vector database with an index such as HNSW is the better choice, and this is not made to replace one.
+
 ## Add it to your project
 
 Both versions need [Ollama](https://ollama.com) installed, and that is all there is to set up. At the first search, Ollama is started if it does not run, and the model is downloaded if it is not there. Until the model is there, and on a computer without Ollama, the search goes by words alone.
